@@ -1,0 +1,151 @@
+{
+  "_config": {
+    "project": "TextAdvance",
+    "pi_expr": "global::ECommons.DalamudServices.Svc.PluginInterface",
+    "include": [
+      "Gui/*.cs"
+    ],
+    "exclude": [
+      "Gui/TabDebug.cs"
+    ],
+    "extra_calls": {
+      ".Section": {
+        "args": [
+          0
+        ],
+        "kind": "T"
+      },
+      "ImGui.ColorEdit4": {
+        "args": [
+          0
+        ],
+        "kind": "L"
+      },
+      "ImGui.DragFloat2": {
+        "args": [
+          0
+        ],
+        "kind": "L"
+      },
+      "ImGui.InputTextWithHint": {
+        "args": [
+          0
+        ],
+        "kind": "L"
+      }
+    }
+  },
+  "strings": {
+    "General config": "一般設定",
+    "Target indicators": "目標指示",
+    "Auto-enable": "自動啟用",
+    "Per area config": "區域個別設定",
+    "Debug": "",
+    "TextAdvance: ": "",
+    "QA": "",
+    "QC": "",
+    "RP": "",
+    "CS": "",
+    "CC": "",
+    "RH": "",
+    "RF": "",
+    "TS": "",
+    "IN": "",
+    "paused externally": "已被外部暫停",
+    "Right click to stop all tasks": "按右鍵停止所有工作",
+    "Auto-enable plugin when you log in with characters:": "以下列角色登入時自動啟用插件：",
+    "Delete": "刪除",
+    "Add current character": "新增目前角色",
+    "Add": "新增",
+    "TextAdvance is stopped by these plugins: {0}": "TextAdvance 已被下列插件停止：{0}",
+    "Remove all locks": "解除所有鎖定",
+    "TextAdvance is externally controlled by {0}. All your settings are being ignored.": "TextAdvance 目前由 {0} 從外部控制，你的所有設定都會被忽略。",
+    "Cancel external control": "取消外部控制",
+    "Plugin operation": "插件運作",
+    "Enable plugin (non-persistent)": "啟用插件（不儲存）",
+    "Don't auto-disable plugin on logout": "登出時不自動停用插件",
+    "Enable quest target indicators (global, persistent)": "啟用任務目標指示（全域，會儲存）",
+    "Enable indicators when plugin is disabled": "插件停用時仍啟用指示",
+    "Enable finder when plugin is disabled": "插件停用時仍啟用搜尋",
+    "You need to have Splatoon plugin installed and enabled for quest target indicators to work": "任務目標指示需要安裝並啟用 Splatoon 插件才能運作",
+    "Auto-interact max radius": "自動互動最大半徑",
+    "Lowering this radius may cause issues": "調低此半徑可能造成問題",
+    "Keybinds": "快捷鍵",
+    "Button to hold to temporarily disable plugin when active:": "插件啟用時，按住此鍵可暫時停用：",
+    "Button to hold to temporarily enable plugin when inactive:": "插件未啟用時，按住此鍵可暫時啟用：",
+    "Functions": "功能",
+    "Automatic quest accept (QA)": "自動接受任務（QA）",
+    "Automatically accepts new quests when talking to quest initiating NPC": "與發布任務的 NPC 交談時自動接受新任務",
+    "Automatic quest complete (QC)": "自動完成任務（QC）",
+    "Automatically completes quests when talking to NPC that completes quest": "與完成任務的 NPC 交談時自動完成任務",
+    "Automatic reward pick (RP)": "自動選擇獎勵（RP）",
+    "Automatically picks quest completion reward based on simple rules that are configured below": "依下方設定的簡單規則，自動選擇任務完成獎勵",
+    "Automatic talk skip (TS)": "自動略過對話（TS）",
+    "Automatically advances most of the subtitles. Some subtitles may only be advanced manually still.": "自動推進大部分字幕。部分字幕仍只能手動推進。",
+    "Auto-confirm request handins (RH)": "自動確認提交物品（RH）",
+    "Automatically confirms most of item requests once filled. Some requests may not be automatically confirmed.": "放入物品後自動確認大部分的物品提交。部分提交可能不會自動確認。",
+    "Automatic request fill (RF)": "自動放入提交物品（RF）",
+    "Automatically fills item request window. Some requests may not be automatically filled.": "自動在物品提交視窗中放入物品。部分提交可能不會自動放入。",
+    "NQ": "",
+    "HQ": "",
+    "Any": "任意",
+    "NQ: Use Normal Quality items first, preserving valuable HQ items.\nHQ: Use High Quality items first.\nAny: Use first available (game default).": "NQ：優先使用 NQ 物品，保留較有價值的 HQ 物品。\nHQ：優先使用 HQ 物品。\n任意：使用第一個可用的物品（遊戲預設）。",
+    "Automatic ESC press during cutscene (CS)": "過場動畫中自動按 ESC（CS）",
+    "Automatically presses ESC key during cutscene when cutscene is skippable. Does not skips normally unskippable cutscenes.": "過場動畫可跳過時自動按下 ESC 鍵。不會跳過原本無法跳過的過場動畫。",
+    "Automatic cutscene skip confirmation (CC)": "自動確認跳過過場動畫（CC）",
+    "Automatically confirms cutscene skips upon pressing ESC.": "按下 ESC 後自動確認跳過過場動畫。",
+    "Automatic interaction with quest-related object (IN)": "自動與任務相關物件互動（IN）",
+    "Automatically interacts with nearby quest-related NPCs and objects.": "自動與附近任務相關的 NPC 和物件互動。",
+    "Overlay": "疊加顯示",
+    "Enable overlay when plugin is enabled": "插件啟用時顯示疊加顯示",
+    "Overlay offset": "疊加顯示位移",
+    "Notifications": "通知",
+    "Disable manual plugin state change notification": "停用手動切換插件狀態的通知",
+    "Disable notification upon login if character has auto-enable on": "角色已設定自動啟用時，停用登入通知",
+    "Disable reward pick chat notification": "停用選擇獎勵的聊天通知",
+    "Reward picking order": "獎勵選擇順序",
+    "Please note: precision is not guaranteed. ": "請注意：不保證精確。",
+    "Navigation": "導航",
+    "Enabled": "啟用",
+    "Auto-interact upon arrival": "抵達後自動互動",
+    "Use no mount": "不使用坐騎",
+    "Mount roulette": "隨機坐騎",
+    "Use sprint and peloton if possible": "可行時使用衝刺與速行",
+    "Print navigation status into chat": "在聊天中顯示導航狀態",
+    "(very experimental) Allow flight": "（非常實驗性）允許飛行",
+    "These functions require Splatoon plugin installed and enabled.": "這些功能需要安裝並啟用 Splatoon 插件。",
+    "You have Splatoon v{0} installed and enabled.": "已安裝並啟用 Splatoon v{0}。",
+    "You have Splatoon v{0} installed but not enabled.": "已安裝 Splatoon v{0}，但尚未啟用。",
+    "You do not have Splatoon installed.": "尚未安裝 Splatoon。",
+    "Get Splatoon": "取得 Splatoon",
+    "Display quest target indicators": "顯示任務目標指示",
+    "Quest target indicator color": "任務目標指示顏色",
+    "Quest target indicator tether": "任務目標指示連線",
+    "Quest target indicator thickness": "任務目標指示粗細",
+    "Enable event object finder": "啟用事件物件搜尋",
+    "Enable event NPC finder": "啟用事件 NPC 搜尋",
+    "Display only while holding key": "僅在按住按鍵時顯示",
+    "Global enable overrides local settings": "全域啟用優先於區域設定",
+    "If this checkbox is checked, when enabling plugin with /at command per area settings will become irrelevant and global settings will be used.\nOtherwise per area settings will always be used, regardless of plugin's global state.": "勾選後，以 /at 指令啟用插件時會忽略區域個別設定，改用全域設定。\n否則不論插件的全域狀態為何，一律使用區域個別設定。",
+    "Current plugin state: globally ": "目前插件狀態：全域",
+    "enabled": "已啟用",
+    "disabled": "已停用",
+    ", locally ": "，區域",
+    "Only modified": "只顯示已修改",
+    "Current: {0}": "目前：{0}",
+    "Remove custom settings": "移除自訂設定",
+    "Automatic quest accept": "自動接受任務",
+    "Automatic quest complete": "自動完成任務",
+    "Automatic reward pick (RP) (BETA)": "自動選擇獎勵（RP）（BETA）",
+    "Automatic talk skip": "自動略過對話",
+    "Semi-automatic request handin": "半自動提交物品",
+    "Automatic request fill (RF) (NEW!)": "自動放入提交物品（RF）（新！）",
+    "Automatic ESC press during cutscene": "過場動畫中自動按 ESC",
+    "Automatic cutscene skip confirmation": "自動確認跳過過場動畫",
+    "No custom settings are present for this area.": "此區域沒有自訂設定。",
+    "Create custom settings": "建立自訂設定",
+    "Filling in request.": "正在放入提交物品。",
+    "This can take couple seconds. If this process is stuck, please click the button below.": "這可能需要幾秒鐘。若卡住了，請點擊下方按鈕。",
+    "Cancel": "取消"
+  }
+}

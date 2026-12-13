@@ -35,43 +35,43 @@ internal class Overlay : Window
         {
             col = ImGuiColors.DalamudRed;
         }
-        ImGuiEx.Text(col, "TextAdvance: ");
+        ImGuiEx.Text(col, TcLoc.T("TextAdvance: "));
         ImGui.SameLine(0, 0);
         if (!blocked || Environment.TickCount64 % 2000 > 1000)
         {
-            ImGuiEx.Text(C.GetEnableQuestAccept() ? col : ImGuiColors.DalamudGrey2, "QA");
+            ImGuiEx.Text(C.GetEnableQuestAccept() ? col : ImGuiColors.DalamudGrey2, TcLoc.T("QA"));
             ImGui.SameLine(0, 0);
             ImGuiEx.Text(ImGuiColors.DalamudGrey, " | ");
             ImGui.SameLine(0, 0);
-            ImGuiEx.Text(C.GetEnableQuestComplete() ? col : ImGuiColors.DalamudGrey2, "QC");
+            ImGuiEx.Text(C.GetEnableQuestComplete() ? col : ImGuiColors.DalamudGrey2, TcLoc.T("QC"));
             ImGui.SameLine(0, 0);
             ImGuiEx.Text(ImGuiColors.DalamudGrey, " | ");
             ImGui.SameLine(0, 0);
-            ImGuiEx.Text(C.GetEnableRewardPick() ? col : ImGuiColors.DalamudGrey2, "RP");
+            ImGuiEx.Text(C.GetEnableRewardPick() ? col : ImGuiColors.DalamudGrey2, TcLoc.T("RP"));
             ImGui.SameLine(0, 0);
             ImGuiEx.Text(ImGuiColors.DalamudGrey, " | ");
             ImGui.SameLine(0, 0);
-            ImGuiEx.Text(C.GetEnableCutsceneEsc() ? col : ImGuiColors.DalamudGrey2, "CS");
+            ImGuiEx.Text(C.GetEnableCutsceneEsc() ? col : ImGuiColors.DalamudGrey2, TcLoc.T("CS"));
             ImGui.SameLine(0, 0);
             ImGuiEx.Text(ImGuiColors.DalamudGrey, " | ");
             ImGui.SameLine(0, 0);
-            ImGuiEx.Text(C.GetEnableCutsceneSkipConfirm() ? col : ImGuiColors.DalamudGrey2, "CC");
+            ImGuiEx.Text(C.GetEnableCutsceneSkipConfirm() ? col : ImGuiColors.DalamudGrey2, TcLoc.T("CC"));
             ImGui.SameLine(0, 0);
             ImGuiEx.Text(ImGuiColors.DalamudGrey, " | ");
             ImGui.SameLine(0, 0);
-            ImGuiEx.Text(C.GetEnableRequestHandin() ? col : ImGuiColors.DalamudGrey2, "RH");
+            ImGuiEx.Text(C.GetEnableRequestHandin() ? col : ImGuiColors.DalamudGrey2, TcLoc.T("RH"));
             ImGui.SameLine(0, 0);
             ImGuiEx.Text(ImGuiColors.DalamudGrey, " | ");
             ImGui.SameLine(0, 0);
-            ImGuiEx.Text(C.GetEnableRequestFill() ? col : ImGuiColors.DalamudGrey2, "RF");
+            ImGuiEx.Text(C.GetEnableRequestFill() ? col : ImGuiColors.DalamudGrey2, TcLoc.T("RF"));
             ImGui.SameLine(0, 0);
             ImGuiEx.Text(ImGuiColors.DalamudGrey, " | ");
             ImGui.SameLine(0, 0);
-            ImGuiEx.Text(C.GetEnableTalkSkip() ? col : ImGuiColors.DalamudGrey2, "TS");
+            ImGuiEx.Text(C.GetEnableTalkSkip() ? col : ImGuiColors.DalamudGrey2, TcLoc.T("TS"));
             ImGui.SameLine(0, 0);
             ImGuiEx.Text(ImGuiColors.DalamudGrey, " | ");
             ImGui.SameLine(0, 0);
-            ImGuiEx.Text(C.GetEnableAutoInteract() ? col : ImGuiColors.DalamudGrey2, "IN");
+            ImGuiEx.Text(C.GetEnableAutoInteract() ? col : ImGuiColors.DalamudGrey2, TcLoc.T("IN"));
             /*ImGui.SameLine(0, 0);
             ImGuiEx.Text(ImGuiColors.DalamudGrey, " | ");
             ImGui.SameLine(0, 0);
@@ -79,7 +79,7 @@ internal class Overlay : Window
         }
         else
         {
-            ImGuiEx.Text(ImGuiColors.DalamudRed, $"paused externally");
+            ImGuiEx.Text(ImGuiColors.DalamudRed, TcLoc.T($"paused externally"));
         }
 
         this.Position = ImGuiHelpers.MainViewport.Pos + new Vector2(ImGuiHelpers.MainViewport.Size.X / 2 - ImGui.GetWindowSize().X / 2, 0) - C.OverlayOffset;
