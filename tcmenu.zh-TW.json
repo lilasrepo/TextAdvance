@@ -1,0 +1,12 @@
+{
+  "project": "TextAdvance",
+  "hook": {
+    "file": "TextAdvance/TextAdvance.cs",
+    "after": "public TextAdvance(IDalamudPluginInterface pluginInterface)\n    {",
+    "expr": "pluginInterface"
+  },
+  "Punchline": {
+    "en": "Quest speedrunning assistance tool. Automatically skips subtitle boxes and confirms cutscene skipping",
+    "zh": "加快任務進度的輔助工具。自動跳過對話字幕，並確認跳過過場動畫"
+  }
+}

@@ -50,7 +50,7 @@ public unsafe class TextAdvance : IDalamudPlugin
     }
 
     public TextAdvance(IDalamudPluginInterface pluginInterface)
-    {
+    { TcMenu.Init(pluginInterface);
         P = this;
         ECommonsMain.Init(pluginInterface, this, Module.SplatoonAPI);
         new TickScheduler(delegate

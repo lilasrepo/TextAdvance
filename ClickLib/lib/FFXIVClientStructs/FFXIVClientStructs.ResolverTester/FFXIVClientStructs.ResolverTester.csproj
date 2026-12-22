@@ -7,6 +7,10 @@
         <Nullable>enable</Nullable>
         <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     </PropertyGroup>
+  <PropertyGroup>
+    <DalamudLibPath>$(MSBuildThisFileDirectory)..\..\..\..\..\..\ref\_dalamud_api13\</DalamudLibPath>
+  </PropertyGroup>
+
 
     <ItemGroup>
       <ProjectReference Include="..\FFXIVClientStructs\FFXIVClientStructs.csproj" />

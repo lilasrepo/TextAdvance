@@ -23,6 +23,10 @@
     <PropertyGroup>
         <GetTargetPathDependsOn>$(GetTargetPathDependsOn);GetDependencyTargetPaths</GetTargetPathDependsOn>
     </PropertyGroup>
+  <PropertyGroup>
+    <DalamudLibPath>$(MSBuildThisFileDirectory)..\..\..\..\..\..\ref\_dalamud_api13\</DalamudLibPath>
+  </PropertyGroup>
+
 
     <Target Name="GetDependencyTargetPaths">
         <ItemGroup>
