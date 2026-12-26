@@ -19,7 +19,7 @@
             else
             {
                 ImGuiEx.TextWrapped(EColor.Red, TcLoc.T($"You do not have Splatoon installed."));
-                if (ImGui.Button(TcLoc.L("Get Splatoon"))) ShellStart("https://puni.sh/plugin/Splatoon");
+                if (ImGui.Button(TcLoc.L("Get Splatoon"))) ShellStart("https://github.com/lilasrepo/Splatoon");
             }
             ImGui.Checkbox(TcLoc.L($"Display quest target indicators"), ref C.MainConfig.QTIQuestEnabled);
             ImGui.ColorEdit4(TcLoc.L($"Quest target indicator color"), ref C.MainConfig.QTIQuestColor, ImGuiColorEditFlags.NoInputs);
